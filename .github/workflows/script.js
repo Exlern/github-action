@@ -1,1 +1,1 @@
-console.log("Hello code step by stepp");
+console.log("Hello code step by step");
