@@ -1,13 +1,11 @@
-name: validate files
-onn: push
+name: Validate files
+on: push
 jobs:
-  validate files:
-   runs-on: ubantu-latest
-   steps:
-
-   - name: get-repo-code
-   uses: actions/checkout@v4
-
-    - name: validate workflow files
-      run: test -f script.js
+  validate-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get repository code
+        uses: actions/checkout@v4
+      - name: Validate workflow script
+        run: test -f .github/workflows/script.js
       
