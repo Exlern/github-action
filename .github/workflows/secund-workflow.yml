@@ -1,14 +1,13 @@
-name: secund workflow
-on: push:
+name: Second workflow
+on: push
 jobs:
-    HELLO-JOB:
-        runs-on: ubantu-latest
-        stepss:
-        - name: "welcime to the github action"
-        run: echo "welcome to the code step by step"
-    BYE-JOB:
-        runs-on: ubuntu-latest
-        steps:
-        - name: "bye"
-        run: echo "bye bye and please like and subscribe to my channel"
-       
+  hello-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome
+        run: echo "Welcome to the code step by step"
+  bye-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Goodbye
+        run: echo "Bye bye"
